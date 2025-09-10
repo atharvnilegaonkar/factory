@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajay Metal Latur</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .section-padding {
+            padding: 80px 0;
+        }
+        #products, #order, #admin {
+            display: none;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-md fixed w-full top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-blue-600">
+                Ajay Metal Latur
+            </a>
+            <div class="flex items-center space-x-6">
+                <a href="#about" class="text-gray-600 hover:text-blue-600 transition-colors duration-300">About</a>
+                <a href="#location" class="text-gray-600 hover:text-blue-600 transition-colors duration-300">Location</a>
+                <a href="#gallery" class="text-gray-600 hover:text-blue-600 transition-colors duration-300">Gallery</a>
+                <a href="#login" class="text-gray-600 hover:text-blue-600 transition-colors duration-300">Login</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gray-900 text-white pt-24 pb-16" style="background-image: url('https://placehold.co/1920x1080/0F172A/E2E8F0?text=Ajay+Metal+Latur'); background-size: cover; background-position: center;">
+        <div class="bg-gray-900 bg-opacity-70 section-padding">
+            <div class="container mx-auto px-6 text-center">
+                <h1 class="text-4xl md:text-6xl font-extrabold leading-tight tracking-tight mb-4">Ajay Metal Latur: Manufacturing Excellence Through Innovation</h1>
+                <p class="text-lg md:text-xl max-w-2xl mx-auto mb-8">
+                    We are a leading provider of high-quality aluminum utensils, including `kadhai`, `pan`, `patila`, and `storage dabba`.
+                </p>
+                <a href="#login" class="inline-block px-8 py-4 bg-blue-600 text-white font-bold text-lg rounded-full shadow-lg hover:bg-blue-700 transition-colors duration-300">
+                    Login to Continue
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="bg-white section-padding">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-blue-800 mb-4">About Our Factory</h2>
+            <p class="text-lg max-w-4xl mx-auto mb-8">
+                With decades of experience, Ajay Metal Latur has built a reputation for precision, efficiency, and unwavering commitment to quality. Our state-of-the-art facility is equipped with the latest technology, and our skilled team is dedicated to bringing your projects to life. We specialize in custom fabrication and large-scale production of durable and long-lasting aluminum utensils.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center mt-12">
+                <div class="p-6 bg-blue-50 rounded-lg shadow-sm">
+                    <h3 class="text-xl font-semibold text-blue-600 mb-2">Our Mission</h3>
+                    <p class="text-gray-600">To provide innovative and sustainable manufacturing solutions that exceed our clients' expectations.</p>
+                </div>
+                <div class="p-6 bg-blue-50 rounded-lg shadow-sm">
+                    <h3 class="text-xl font-semibold text-blue-600 mb-2">Our Vision</h3>
+                    <p class="text-gray-600">To be a global leader in manufacturing, recognized for our quality, integrity, and technological advancement.</p>
+                </div>
+                <div class="p-6 bg-blue-50 rounded-lg shadow-sm">
+                    <h3 class="text-xl font-semibold text-blue-600 mb-2">Our Values</h3>
+                    <p class="text-gray-600">Integrity, Quality, Safety, and Continuous Improvement are at the core of everything we do.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="bg-white section-padding">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-blue-800 mb-4">Find Us Here</h2>
+            <p class="text-center text-gray-600 mb-6">
+                MH SH 145, Shree Ganpati Nagar, Patil Nagar, Harangul Bk., Maharashtra 413531
+            </p>
+            <div class="w-full h-96 rounded-lg overflow-hidden shadow-xl">
+                <iframe
+                    src="https://maps.google.com/maps?q=MH%20SH%20145,%20Shree%20Ganpati%20Nagar,%20Patil%20Nagar,%20Harangul%20Bk.,%20Maharashtra%20413531&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                    width="100%"
+                    height="100%"
+                    style="border:0;"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+            <p class="text-center mt-4">
+                <a href="https://maps.google.com/maps?q=MH%20SH%20145,%20Shree%20Ganpati%20Nagar,%20Patil%20Nagar,%20Harangul%20Bk.,%20Maharashtra%20413531" target="_blank" class="text-blue-600 hover:underline">
+                    View on Google Maps
+                </a>
+            </p>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="bg-gray-100 section-padding">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-blue-800 mb-8">Our Products</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Kadhai Set -->
+                <div class="rounded-lg overflow-hidden shadow-lg bg-white p-4 text-center">
+                    <img id="kadhai-image" src="https://placehold.co/600x400/CCCCCC/666666?text=Click+to+Generate" alt="Aluminum Kadhai Set" class="w-full h-full object-cover">
+                    <div class="p-4">
+                        <h3 class="text-lg font-semibold text-blue-600 mb-2">Kadhai Set</h3>
+                        <button onclick="generateAndSetImage('kadhai-image', 'A professional, high-quality product photo of a shiny aluminum kadhai set with lids on a simple white background.')" class="bg-blue-500 text-white font-bold py-2 px-4 rounded hover:bg-blue-600 transition-colors duration-200">
+                            Generate Image
+                        </button>
+                        <div id="kadhai-loading" class="hidden mt-2 text-sm text-gray-500">Generating...</div>
+                        <div id="kadhai-error" class="mt-2 text-sm text-red-500 font-medium"></div>
+                    </div>
+                </div>
+                <!-- Non-stick Pan -->
+                <div class="rounded-lg overflow-hidden shadow-lg bg-white p-4 text-center">
+                    <img id="pan-image" src="https://placehold.co/600x400/CCCCCC/666666?text=Click+to+Generate" alt="Non-stick Pan" class="w-full h-full object-cover">
+                    <div class="p-4">
+                        <h3 class="text-lg font-semibold text-blue-600 mb-2">Non-stick Pan</h3>
+                        <button onclick="generateAndSetImage('pan-image', 'A professional, high-quality product photo of a black non-stick pan with a black handle on a simple white background.')" class="bg-blue-500 text-white font-bold py-2 px-4 rounded hover:bg-blue-600 transition-colors duration-200">
+                            Generate Image
+                        </button>
+                        <div id="pan-loading" class="hidden mt-2 text-sm text-gray-500">Generating...</div>
+                        <div id="pan-error" class="mt-2 text-sm text-red-500 font-medium"></div>
+                    </div>
+                </div>
+                <!-- Patila -->
+                <div class="rounded-lg overflow-hidden shadow-lg bg-white p-4 text-center">
+                    <img id="patila-image" src="https://placehold.co/600x400/CCCCCC/666666?text=Click+to+Generate" alt="Patila" class="w-full h-full object-cover">
+                    <div class="p-4">
+                        <h3 class="text-lg font-semibold text-blue-600 mb-2">Patila</h3>
+                        <button onclick="generateAndSetImage('patila-image', 'A professional, high-quality product photo of a shiny aluminum patila with a lid on a simple white background.')" class="bg-blue-500 text-white font-bold py-2 px-4 rounded hover:bg-blue-600 transition-colors duration-200">
+                            Generate Image
+                        </button>
+                        <div id="patila-loading" class="hidden mt-2 text-sm text-gray-500">Generating...</div>
+                        <div id="patila-error" class="mt-2 text-sm text-red-500 font-medium"></div>
+                    </div>
+                </div>
+                <!-- Storage Dabba -->
+                <div class="rounded-lg overflow-hidden shadow-lg bg-white p-4 text-center">
+                    <img id="dabba-image" src="https://placehold.co/600x400/CCCCCC/666666?text=Click+to+Generate" alt="Storage Dabba" class="w-full h-full object-cover">
+                    <div class="p-4">
+                        <h3 class="text-lg font-semibold text-blue-600 mb-2">Storage Dabba</h3>
+                        <button onclick="generateAndSetImage('dabba-image', 'A professional, high-quality product photo of a shiny aluminum storage dabba with a lid on a simple white background.')" class="bg-blue-500 text-white font-bold py-2 px-4 rounded hover:bg-blue-600 transition-colors duration-200">
+                            Generate Image
+                        </button>
+                        <div id="dabba-loading" class="hidden mt-2 text-sm text-gray-500">Generating...</div>
+                        <div id="dabba-error" class="mt-2 text-sm text-red-500 font-medium"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Login Section -->
+    <section id="login" class="bg-gray-100 section-padding">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-blue-800 mb-8">Login</h2>
+            <div class="max-w-xl mx-auto p-8 rounded-lg shadow-xl bg-white">
+                <form id="loginForm">
+                    <div class="mb-6">
+                        <label for="roleInput" class="block text-gray-700 font-semibold mb-2">Enter your role (admin/user)</label>
+                        <input type="text" id="roleInput" class="w-full px-4 py-3 rounded-lg border-2 border-gray-300 focus:outline-none focus:border-blue-500 transition-colors" placeholder="e.g., admin or user" required>
+                    </div>
+                    <button type="submit" class="w-full bg-blue-600 text-white font-bold py-3 px-6 rounded-lg shadow-md hover:bg-blue-700 transition-colors duration-300">
+                        Login
+                    </button>
+                    <div class="mt-4 text-center">
+                        <p class="text-sm text-gray-600">Your User ID: <span id="userIdDisplay">Loading...</span></p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section (Now with dynamic data) -->
+    <section id="products" class="bg-white section-padding">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-blue-800 mb-8">Our Products & Stock</h2>
+            <div id="products-list" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Products will be dynamically loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Section -->
+    <section id="order" class="bg-gray-100 section-padding">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-blue-800 mb-8">Place an Order</h2>
+            <div class="max-w-xl mx-auto p-8 rounded-lg shadow-xl bg-white">
+                <form id="orderForm">
+                    <div class="mb-6">
+                        <label for="productSelect" class="block text-gray-700 font-semibold mb-2">Select Product</label>
+                        <select id="productSelect" class="w-full px-4 py-3 rounded-lg border-2 border-gray-300 focus:outline-none focus:border-blue-500 transition-colors">
+                            <option value="">-- Please select a product --</option>
+                        </select>
+                    </div>
+                    <div class="mb-6">
+                        <label for="quantityInput" class="block text-gray-700 font-semibold mb-2">Quantity</label>
+                        <input type="number" id="quantityInput" class="w-full px-4 py-3 rounded-lg border-2 border-gray-300 focus:outline-none focus:border-blue-500 transition-colors" min="1" required>
+                    </div>
+                    <button type="submit" class="w-full bg-green-600 text-white font-bold py-3 px-6 rounded-lg shadow-md hover:bg-green-700 transition-colors duration-300">
+                        Place Order
+                    </button>
+                    <div id="order-status" class="mt-4 text-center hidden"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admin Section -->
+    <section id="admin" class="bg-white section-padding">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-blue-800 mb-8">Admin Panel: Add/Update Stock</h2>
+            <div class="max-w-xl mx-auto p-8 rounded-lg shadow-xl bg-gray-50">
+                <form id="adminForm">
+                    <div class="mb-6">
+                        <label for="productName" class="block text-gray-700 font-semibold mb-2">Product Name</label>
+                        <input type="text" id="productName" class="w-full px-4 py-3 rounded-lg border-2 border-gray-300 focus:outline-none focus:border-blue-500 transition-colors" required>
+                    </div>
+                    <div class="mb-6">
+                        <label for="initialStock" class="block text-gray-700 font-semibold mb-2">Initial Stock Quantity</label>
+                        <input type="number" id="initialStock" class="w-full px-4 py-3 rounded-lg border-2 border-gray-300 focus:outline-none focus:border-blue-500 transition-colors" min="0" required>
+                    </div>
+                    <button type="submit" class="w-full bg-blue-600 text-white font-bold py-3 px-6 rounded-lg shadow-md hover:bg-blue-700 transition-colors duration-300">
+                        Add/Update Product
+                    </button>
+                    <div id="admin-status" class="mt-4 text-center hidden"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2024 Ajay Metal Latur. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, signInWithCustomToken, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, collection, onSnapshot, doc, runTransaction, addDoc, setDoc } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        // Firebase Initialization
+        const firebaseConfig = JSON.parse(typeof __firebase_config !== 'undefined' ? __firebase_config : '{}');
+        const app = initializeApp(firebaseConfig);
+        const db = getFirestore(app);
+        const auth = getAuth(app);
+        
+        let userId = null;
+        let products = [];
+        let isAuthReady = false;
+        
+        // Use provided token for authentication
+        if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token.length > 0) {
+            signInWithCustomToken(auth, __initial_auth_token).catch((error) => {
+                console.error("Error signing in with custom token:", error);
+                signInAnonymously(auth);
+            });
+        } else {
+            signInAnonymously(auth);
+        }
+
+        onAuthStateChanged(auth, (user) => {
+            if (user) {
+                userId = user.uid;
+                document.getElementById('userIdDisplay').textContent = userId;
+                isAuthReady = true;
+                setupFirestoreListeners();
+            } else {
+                console.error("User is not signed in.");
+                document.getElementById('userIdDisplay').textContent = 'Not Signed In';
+            }
+        });
+        
+        // Define Firestore collection paths
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'default-app-id';
+        const productsRef = collection(db, `artifacts/${appId}/public/data/products`);
+        const ordersRef = collection(db, `artifacts/${appId}/public/data/orders`);
+
+        // Function to set up real-time listeners
+        function setupFirestoreListeners() {
+            onSnapshot(productsRef, (snapshot) => {
+                products = snapshot.docs.map(doc => ({ id: doc.id, ...doc.data() }));
+                renderProducts();
+                populateProductDropdown();
+            }, (error) => {
+                console.error("Error getting products:", error);
+            });
+        }
+
+        // Function to render products on the page
+        function renderProducts() {
+            const productsList = document.getElementById('products-list');
+            productsList.innerHTML = '';
+            if (products.length === 0) {
+                productsList.innerHTML = '<p class="col-span-3 text-gray-500">No products available. Please add some using the admin panel.</p>';
+                return;
+            }
+            products.forEach(product => {
+                const productCard = `
+                    <div class="bg-gray-100 p-6 rounded-lg shadow-sm">
+                        <h3 class="text-xl font-semibold text-blue-600 mb-2">${product.name}</h3>
+                        <p class="text-gray-600">Current Stock: <span class="font-bold">${product.stock}</span></p>
+                    </div>
+                `;
+                productsList.innerHTML += productCard;
+            });
+        }
+
+        // Function to populate the product dropdown for orders
+        function populateProductDropdown() {
+            const productSelect = document.getElementById('productSelect');
+            productSelect.innerHTML = '<option value="">-- Please select a product --</option>';
+            products.forEach(product => {
+                const option = document.createElement('option');
+                option.value = product.id;
+                option.textContent = `${product.name} (Stock: ${product.stock})`;
+                productSelect.appendChild(option);
+            });
+        }
+
+        // Handle login form submission
+        const loginForm = document.getElementById('loginForm');
+        loginForm.addEventListener('submit', (event) => {
+            event.preventDefault();
+            const role = document.getElementById('roleInput').value.toLowerCase();
+            const sections = {
+                'user': ['products', 'order'],
+                'admin': ['products', 'admin']
+            };
+
+            // Hide all sections first
+            Object.values(sections).flat().forEach(id => {
+                document.getElementById(id).style.display = 'none';
+            });
+
+            // Show sections based on role
+            if (sections[role]) {
+                sections[role].forEach(id => {
+                    document.getElementById(id).style.display = 'block';
+                });
+                document.getElementById('login').style.display = 'none';
+            } else {
+                alert("Invalid role. Please enter 'admin' or 'user'.");
+            }
+        });
+
+        // Handle order form submission
+        const orderForm = document.getElementById('orderForm');
+        const orderStatus = document.getElementById('order-status');
+
+        orderForm.addEventListener('submit', async (event) => {
+            event.preventDefault();
+            const productId = document.getElementById('productSelect').value;
+            const quantity = parseInt(document.getElementById('quantityInput').value);
+
+            if (!productId || quantity <= 0) {
+                orderStatus.textContent = "Please select a product and enter a valid quantity.";
+                orderStatus.className = "mt-4 text-center text-red-500 font-semibold block";
+                return;
+            }
+
+            const productDocRef = doc(db, `artifacts/${appId}/public/data/products`, productId);
+
+            try {
+                await runTransaction(db, async (transaction) => {
+                    const productDoc = await transaction.get(productDocRef);
+                    if (!productDoc.exists()) {
+                        throw "Product does not exist!";
+                    }
+
+                    const newStock = productDoc.data().stock - quantity;
+                    if (newStock < 0) {
+                        throw "Insufficient stock for this order.";
+                    }
+
+                    // Decrement stock
+                    transaction.update(productDocRef, { stock: newStock });
+
+                    // Record the order
+                    transaction.set(doc(ordersRef), {
+                        productId: productId,
+                        quantity: quantity,
+                        userId: userId,
+                        timestamp: new Date().toISOString(),
+                    });
+                });
+
+                orderStatus.textContent = "Order placed successfully! Stock has been updated.";
+                orderStatus.className = "mt-4 text-center text-green-600 font-semibold block";
+                orderForm.reset();
+
+            } catch (error) {
+                orderStatus.textContent = `Error: ${error}`;
+                orderStatus.className = "mt-4 text-center text-red-500 font-semibold block";
+                console.error("Order transaction failed: ", error);
+            }
+        });
+
+        // Handle admin form submission
+        const adminForm = document.getElementById('adminForm');
+        const adminStatus = document.getElementById('admin-status');
+
+        adminForm.addEventListener('submit', async (event) => {
+            event.preventDefault();
+            const productName = document.getElementById('productName').value;
+            const initialStock = parseInt(document.getElementById('initialStock').value);
+
+            if (!productName || initialStock < 0) {
+                adminStatus.textContent = "Please enter a product name and a valid stock quantity.";
+                adminStatus.className = "mt-4 text-center text-red-500 font-semibold block";
+                return;
+            }
+
+            try {
+                const productData = {
+                    name: productName,
+                    stock: initialStock,
+                    timestamp: new Date().toISOString(),
+                };
+                
+                await addDoc(productsRef, productData);
+                
+                adminStatus.textContent = `Product "${productName}" added/updated successfully!`;
+                adminStatus.className = "mt-4 text-center text-green-600 font-semibold block";
+                adminForm.reset();
+
+            } catch (error) {
+                adminStatus.textContent = "Error adding product. See console for details.";
+                adminStatus.className = "mt-4 text-center text-red-500 font-semibold block";
+                console.error("Error adding product: ", error);
+            }
+        });
+
+        // New function to generate and set image
+        async function generateAndSetImage(imageId, prompt) {
+            const imageElement = document.getElementById(imageId);
+            const loadingElement = document.getElementById(imageId.replace('-image', '-loading'));
+            const errorElement = document.getElementById(imageId.replace('-image', '-error'));
+            const generateButton = imageElement.nextElementSibling.querySelector('button');
+
+            // Show loading state
+            imageElement.src = "https://placehold.co/600x400/CCCCCC/666666?text=Generating...";
+            generateButton.disabled = true;
+            loadingElement.classList.remove('hidden');
+            errorElement.textContent = ""; // Clear any previous error messages
+
+            const payload = {
+                instances: [{
+                    prompt: prompt
+                }],
+                parameters: {
+                    "sampleCount": 1
+                }
+            };
+            const apiKey = "";
+            const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/imagen-3.0-generate-002:predict?key=${apiKey}`;
+
+            try {
+                const response = await fetch(apiUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+                
+                if (!response.ok) {
+                    const errorDetails = await response.text();
+                    throw new Error(`API call failed with status ${response.status}. Details: ${errorDetails}`);
+                }
+
+                const result = await response.json();
+                const base64Data = result?.predictions?.[0]?.bytesBase64Encoded;
+
+                if (base64Data) {
+                    const imageUrl = `data:image/png;base64,${base64Data}`;
+                    imageElement.src = imageUrl;
+                } else {
+                    throw new Error("Image generation failed: No base64 data was returned in the response.");
+                }
+            } catch (error) {
+                console.error("Error generating image:", error);
+                imageElement.src = "https://placehold.co/600x400/EF4444/FFFFFF?text=Error";
+                errorElement.textContent = `Error: ${error.message}. Please try again.`;
+            } finally {
+                generateButton.disabled = false;
+                loadingElement.classList.add('hidden');
+            }
+        }
+        
+        // Expose function to global scope
+        window.generateAndSetImage = generateAndSetImage;
+
+        // Initial setup
+        renderProducts(); // Render empty list initially
+    </script>
+
+</body>
+</html>
